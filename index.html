@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>قائمة طعام المطعم</title>
+  <link rel="stylesheet" href="style.css" />
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header class="header">
+    <h1 class="restaurant-title">مطعم الوجبات الشهية</h1>
+    <nav class="nav">
+      <ul class="nav-list">
+        <li><a href="#" data-category="all" class="nav-link active">الكل</a></li>
+        <li><a href="#" data-category="western" class="nav-link">وجبات سريعة غربية</a></li>
+        <li><a href="#" data-category="eastern" class="nav-link">وجبات شرقية</a></li>
+        <li><a href="#" data-category="shawarma" class="nav-link">شاورما</a></li>
+        <li><a href="#" data-category="grills" class="nav-link">مشاوي</a></li>
+        <li><a href="#" data-category="drinks" class="nav-link">مشروبات</a></li>
+        <li><a href="#" data-category="cocktails" class="nav-link">كوكتيلات</a></li>
+        <li><a href="#" data-category="fruit" class="nav-link">سلطات فواكه</a></li>
+        <li><a href="#" data-category="hookah" class="nav-link">أراكيل</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="menu" class="menu">
+    <!-- Western Fast Food -->
+    <section class="category" id="western" data-category="western">
+      <h2 class="category-title">وجبات سريعة غربية</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/burger.jpg" alt="برغر" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">برغر كلاسيكي</h3>
+            <p class="card-price">€10</p>
+            <p class="card-description">
+              يتكون البرغر من فطيرة لحم مفروم تقدم داخل خبز مقطوع وغالباً ما تصاحبها الخس والطماطم والبصل والجبن مع صلصات مثل الكاتشب أو المايونيز.
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/pizza.jpg" alt="بيتزا" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">بيتزا مارغريتا</h3>
+            <p class="card-price">€12</p>
+            <p class="card-description">
+              البيتزا طبق إيطالي يتألف من قاعدة مسطحة من عجين القمح المخمر يعلوها صلصة الطماطم والجبن وتخبز في درجات حرارة عالية.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Eastern Meals -->
+    <section class="category" id="eastern" data-category="eastern">
+      <h2 class="category-title">وجبات شرقية</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/falafel.jpg" alt="فلافل" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">فلافل</h3>
+            <p class="card-price">€8</p>
+            <p class="card-description">
+              الفلافل كرات مقلية أو أقراص من الفول أو الحمص تُخلط بالأعشاب والتوابل وتقلى حتى تصبح ذهبية اللون.
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/hummus.jpg" alt="حمص" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">حمص بالطحينة</h3>
+            <p class="card-price">€6</p>
+            <p class="card-description">
+              الحمص عبارة عن غموس من الحمص المهروس مع الطحينة وعصير الليمون والثوم، ويزين بزيت الزيتون وحبوب الحمص الكاملة.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Shawarma -->
+    <section class="category" id="shawarma" data-category="shawarma">
+      <h2 class="category-title">شاورما</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/shawarma.jpg" alt="شاورما" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">شاورما لحم</h3>
+            <p class="card-price">€9</p>
+            <p class="card-description">
+              الشاورما طبق من اللحم يُقطع شرائح رقيقة ويُكدس في شكل مخروطي ويشوى ببطء على سيخ عمودي.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Grills -->
+    <section class="category" id="grills" data-category="grills">
+      <h2 class="category-title">مشاوي</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/kebab.jpg" alt="كباب" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">كباب مشوي</h3>
+            <p class="card-price">€11</p>
+            <p class="card-description">
+              الكباب عبارة عن قطع لحم متبلة بزيت الزيتون وعصير الليمون والبهارات توضع مع الخضروات على سيخ وتشوى على النار.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Drinks -->
+    <section class="category" id="drinks" data-category="drinks">
+      <h2 class="category-title">مشروبات</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/tea.jpg" alt="شاي" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">شاي أخضر</h3>
+            <p class="card-price">€3</p>
+            <p class="card-description">
+              الشاي مشروب عطري يتم تحضيره بسكب الماء الساخن على أوراق كاميليا سينينسيس، وهو ثاني أكثر مشروب استهلاكًا بعد الماء.
+            </p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="assets/ayran.jpg" alt="عيران" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">عيران</h3>
+            <p class="card-price">€4</p>
+            <p class="card-description">
+              العيران شراب بارد يعتمد على اللبن ويضاف إليه الماء والملح وقد يُنكه بالأعشاب كالنعناع.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Cocktails -->
+    <section class="category" id="cocktails" data-category="cocktails">
+      <h2 class="category-title">كوكتيلات</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/cocktail.jpg" alt="سموذي" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">سموذي فواكه</h3>
+            <p class="card-price">€5</p>
+            <p class="card-description">
+              السموذي مشروب يتم تحضيره بهرس المكونات في الخلاط، غالبًا ما يضم الفواكه والخضروات واللبن أو الحليب.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Fruit Salads -->
+    <section class="category" id="fruit" data-category="fruit">
+      <h2 class="category-title">سلطات فواكه</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/fruit_salad.jpg" alt="سلطة فواكه" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">سلطة فواكه</h3>
+            <p class="card-price">€6</p>
+            <p class="card-description">
+              تتكون سلطة الفواكه من أنواع مختلفة من الفواكه، ويمكن أن تُقدم في عصائرها أو في شرابٍ بسيط وتُعتبر طبقًا جانبيًا أو تحلية.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <!-- Hookah -->
+    <section class="category" id="hookah" data-category="hookah">
+      <h2 class="category-title">أراكيل</h2>
+      <div class="cards">
+        <article class="card">
+          <img src="assets/hookah.jpg" alt="أركيلة" class="card-image" />
+          <div class="card-content">
+            <h3 class="card-title">أركيلة بطعم التفاح</h3>
+            <p class="card-price">€15</p>
+            <p class="card-description">
+              الأركيلة (النرجيلة) هي أداة للتبخير والتدخين يمر الدخان عبر الماء قبل استنشاقه.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <p>© 2025 مطعم الوجبات الشهية. جميع الحقوق محفوظة.</p>
+  </footer>
+</body>
+</html>
